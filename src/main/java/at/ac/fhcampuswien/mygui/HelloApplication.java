@@ -14,7 +14,14 @@ import java.util.Arrays;
 
 public class HelloApplication extends Application {
     @Override
+    public void init() throws Exception {
+        super.init();
+        System.out.println("i am in init");
+    }
+
+    @Override
     public void start(Stage stage) {
+        System.out.println("i am in start");
         SceneManager.getInstance().setPrimaryStage(stage, "Hello!");
         SceneManager.getInstance().switchScene("hello-view.fxml");
     }
