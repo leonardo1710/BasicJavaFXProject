@@ -16,6 +16,9 @@ public class HelloApplication extends Application {
     @Override
     public void init() throws Exception {
         super.init();
+        System.out.println("another text");
+        System.out.println("i am in init");
+        int x = 6;
     }
 
     @Override
